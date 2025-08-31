@@ -1,10 +1,16 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native-web';
+import Contador from './components/Contador';
+import Saudacao from './components/Saudacao';
+import Calculadora from './components/Calculadora';
+
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+      <Saudacao nome="Kaique"></Saudacao>
+      <Calculadora/>
+      <Contador/>
       <StatusBar style="auto" />
     </View>
   );
